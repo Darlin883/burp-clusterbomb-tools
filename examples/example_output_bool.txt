@@ -1,0 +1,10 @@
+[*] Starting Boolean-based SQLi extraction...
+[+] Found character 1: S
+[+] Found character 2: e
+[+] Found character 3: c
+[+] Found character 4: r
+[+] Found character 5: e
+[+] Found character 6: t
+[+] Extraction complete: Secret
+[+] Total requests sent: 312
+[+] Time elapsed: 28.4s

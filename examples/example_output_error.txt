@@ -1,0 +1,9 @@
+[*] Starting Error-based SQLi extraction...
+[!] Detected error payload success on char 1 -> S
+[!] Detected error payload success on char 2 -> e
+[!] Detected error payload success on char 3 -> c
+[!] Detected error payload success on char 4 -> r
+[!] Detected error payload success on char 5 -> e
+[!] Detected error payload success on char 6 -> t
+[+] Extraction complete: Secret
+[+] HTTP 500 error responses: 6

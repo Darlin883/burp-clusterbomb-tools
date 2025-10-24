@@ -1,0 +1,9 @@
+[*] Starting Time-based SQLi extraction...
+[+] Found character 1: S (delay 5.01s)
+[+] Found character 2: e (delay 5.03s)
+[+] Found character 3: c (delay 5.07s)
+[+] Found character 4: r (delay 5.05s)
+[+] Found character 5: e (delay 5.02s)
+[+] Found character 6: t (delay 5.01s)
+[+] Extraction complete: Secret
+[+] Total time: 62.3s
